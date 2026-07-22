@@ -1,0 +1,10 @@
+class NetworkConstants {
+  const NetworkConstants._();
+  static const String offerPng =
+      'https://s3-alpha-sig.figma.com/img/e8fc/d947/56aaff8c195cdf6d589de86313829d41?Expires=1730678400&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=ordy4MInb8~XwwGzh9DU4gaDljOdip-If9NFIkdtnKtUts4Zu0dOTHNZ52aUZhn5Uvy6T4qeaLAxR4weNCz9-Mholf4RHwyv63t491-24mwmeGRijOIgZgznkHiXqyKPxT5VkR9AhD~2olbngHkR6mPD4WF5d1LPYgxDweZb0mxIH0wWpnbkX6nOcMCv85mAmcwnCNusSNRT1pWHsolFh1cqT6-qldj78i0FZ-HVlQvo-c~VltiU-GywDVeXlshzroWC2pz1zFlENwn7SFQmYf1E~NY3DBnQZe17XqoX~UudbwkJjvOSzdzPgm67RTrLRBwhrEBx40ZxRfwg8Os~Dg__';
+
+  static const String cardListPng =
+      'https://s3-alpha-sig.figma.com/img/53bc/2a1b/9b82270dcd396c04d017c640e1660e06?Expires=1728864000&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=nj7lupvgyfIxjPZ8Dx-UN67-f6D37Mk~FlwycymK-5y4VYGLSFFtiNJ0eOhHY7~Y9DSYL18I5n3bnWBDE6ic97FMDGkAjqQm9fdXZtWaDdFkTTCUC0OfEN3hGgyv0H6eQo3ktw9BGMkSIXDLcU2qI4fHOFKVIhrFc1sF2GJIhkGvOZSkIVKXIWv2RRr83rQ8GjkwDjMjjJHL7EHxV4P~0XZE2TJYyuz0zTp~K-HkKrM~bsYwRhD~gimst7vlKkWPCVBvSVFwHRIcyHJBvUOCgPlDRHtrTEtsY3Ck18ZEov0RSrjxOvvX9wBiXUytcwdX9RrnKKxOKqWergvEjRZUQA__';
+  static const String profilePic =
+      'https://s3-alpha-sig.figma.com/img/8061/1c04/c50d8d76179d64078d88e2c2b18c6d8f?Expires=1728864000&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=eUUrEJZoIjU0o85wVLCSZUmWWFDSygIvi1nch4wqWaBj71cTAfL3FluEq~n9RBjm6urGkBhdlHzn6x8zRWcyrOgKdoGHQpClcBuOTII~H~jN4FwuwewHZ2XNJBOCOFM5NEkMGeMyf7nm19dUJInGhrMhb-4ARTqLYfFWy2XGshJJW~HMTVummB4~n~QhhBxH92Cf1MXbnWivjwx5NRklYkKH1o3ZpSDuAd5aaCcEPvhtG~hD1hLdEti-DDqGiTofEZ2meGSCQ4~kCrOaOyEQzK~032CTB7VMfJme13564~LoekBp9vAMx2tdEBT8PHY4VbwM7Gdr5hLUBEpzTa6iQw__';
+}

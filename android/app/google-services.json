@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "486330008499",
+    "project_id": "vocal-catalyst-464216-h3",
+    "storage_bucket": "vocal-catalyst-464216-h3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486330008499:android:ca989a4fe68760621e81c6",
+        "android_client_info": {
+          "package_name": "com.compas.bouncer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486330008499-hj3c3e5pq0ssnf5uo02sl9g6hobt9b4s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.compas.bouncer",
+            "certificate_hash": "4d0953ff4a6b279efccac438445686d7bf23ee92"
+          }
+        },
+        {
+          "client_id": "486330008499-ievqf8dmjiku9uji0e9pooo2nrooimsd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.compas.bouncer",
+            "certificate_hash": "90312f5be9a47f5fdf9238091148974c0366848e"
+          }
+        },
+        {
+          "client_id": "486330008499-u83kgbfq23fs8h35hj36kqvr72bcr28s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.compas.bouncer",
+            "certificate_hash": "e1f232d1e2dadfb6344daf722c61c58276fb55ec"
+          }
+        },
+        {
+          "client_id": "486330008499-mpolvpisbebl1qtljlqcl040dtgkosgr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdirB2ISSn0zvhB_PB-jm-iCaU2-dn--U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486330008499-mpolvpisbebl1qtljlqcl040dtgkosgr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "486330008499-2jqarh0tuekikh6jsqudqkv9opigmrjt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.compas.bouncer"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
